@@ -1,6 +1,6 @@
 # RUNA Harbor — iOS (TestFlight)
 
-This repo holds the Godot-exported Xcode project for **the whole RUNA game** (opens in Dawncrest, like
+This repo holds the Godot-exported Xcode project for **the whole RUNA game** (TestFlight 17, Dec 7 2026: built from AnimeMMORPG 4548f7c1; opens in Dawncrest, like
 `Play Runa.cmd`), split into `parts/` because GitHub caps single files at 100 MB. The App Store Connect app
 record is still named "RUNA Harbor"; rename it there any time (App Information), the bundle ID stays. A GitHub Actions workflow builds it on a
 Mac runner and uploads it to TestFlight. No Mac needed.
