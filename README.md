@@ -54,3 +54,9 @@ Connect API), and update `ASC_KEY_ID` and `ASC_KEY_P8`. The issuer and team IDs 
 Re-export from the main project (`tools/web_build_v01/build_web.sh` with `TARGET=ios`: `slim`, `ios settings`,
 `import` until done, `ios`),
 tar + gzip `build_ios/`, split into 90 MB pieces, replace `parts/`, regenerate `parts.sha256`.
+
+## TestFlight 18 / iOS v13 (Dec 15 2026)
+AnimeMMORPG d09161c8 + the on-disk Dawnweaver rename (uncommitted app-chat edits) + the Harbor Rescue exit fix
+(harbor_depths.gd). Opens in the new Dawncrest (`RUNA_TOWN` = `new`), its own Harbor Rescue, rebuilt heroes,
+townsfolk, quest givers and enemies. No town bake in this pack (the new town builds live; about 24 s to play on the VM).
+Pack 1,396,888,812 bytes, 10 parts (part10 of build 17 removed). Handoff: docs/production/ios_v13_HANDOFF.md.
