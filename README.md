@@ -60,3 +60,8 @@ AnimeMMORPG d09161c8 + the on-disk Dawnweaver rename (uncommitted app-chat edits
 (harbor_depths.gd). Opens in the new Dawncrest (`RUNA_TOWN` = `new`), its own Harbor Rescue, rebuilt heroes,
 townsfolk, quest givers and enemies. No town bake in this pack (the new town builds live; about 24 s to play on the VM).
 Pack 1,396,888,812 bytes, 10 parts (part10 of build 17 removed). Handoff: docs/production/ios_v13_HANDOFF.md.
+
+## TestFlight 19 / iOS v15 (Dec 19 2026)
+AnimeMMORPG 370382a7 (ios_v15_HANDOFF: one game, two zones) + the on-disk Dawnweaver rename. The hand-built Dawncrest, Goldenreach and its
+warren, the world in zones with the blue border line, both bakes (Dawncrest heights/plants, Goldenreach p1), HUD v30, Mixamo / KayKit motion.
+Pack 1,697,518,960 bytes, 12 parts.
